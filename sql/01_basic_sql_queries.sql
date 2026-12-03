@@ -29,7 +29,7 @@ FROM nyc_census_blocks;
 SELECT
     SUM(popn_total) AS manhattan_pop
 FROM nyc_census_blocks
-WHERE boroname = 'Manhattan'
+WHERE boroname = 'Manhattan';
 
 
 -- Exercise 3: For each borough, what percentage of the population is black?
